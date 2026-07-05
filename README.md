@@ -1,2 +1,3 @@
 # my-own-blog
 this is a website created by meeee 
+This personal blog was developed as a creative project to document my journey, featuring a unique "Red Thread" navigation system that connects three distinct content sections. The layout was built using custom HTML and CSS to ensure a highly personalized aesthetic. This project was created entirely through manual coding without the use of AI to ensure all design and implementation choices reflect my own creative process and technical skills.
